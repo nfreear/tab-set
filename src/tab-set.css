@@ -1,0 +1,30 @@
+/*!
+  Initial <tab-set> styles.
+*/
+tab-set,
+my-tab-set {
+  [focusgroup] {
+    button,
+    [role = tab] {
+      border-bottom: none;
+      border-radius: .2rem;
+      font-size: inherit;
+      padding: .5rem;
+    }
+
+    [focusgroupstart],
+    [aria-selected = true] {
+      background-color: #111;
+      border-radius: .2rem;
+      color: white;
+    }
+  }
+
+  [role = tabpanel] {
+    display: none;
+
+    &[data-active = true] {
+      display: block;
+    }
+  }
+}

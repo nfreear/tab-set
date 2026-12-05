@@ -1,0 +1,9 @@
+{
+  "name": "tab-set",
+  "description": "Custom element using the new `focusgroup` attribute and ARIA to implement a set of tabs and tabpanels.",
+  "type": "module",
+  "exports": {
+    ".": "./src/TabSetElement.js",
+    "./tab-set.css": "./src/tab-set.css"
+  }
+}
